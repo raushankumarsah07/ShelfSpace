@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 240">
+<defs><g id="spray">
+<path d="M11 110Q1 27 43 20Q77 15 77 51" stroke="#5e4365" stroke-width="2" fill="none"/>
+<path fill="#715278" d="M12 97Q13 70 34 72Q21 94 12 97M11 74Q-3 61 1 48Q14 52 11 74M15 56Q26 59 34 45Q24 42 15 56M31 24Q12 27 11 5Q30 8 31 24M55 22Q66 22 71 4Q53 5 55 22M63 27Q46 24 42 44Q61 44 63 27"/>
+<path fill="#ffecbf" d="M21 41Q16 17 34 25Q45 13 49 31Q56 45 40 38Q27 52 21 41M53 52Q43 38 57 39Q61 27 68 37Q83 38 71 49Q76 60 64 53Q53 65 53 52"/>
+<circle cx="34" cy="34" r="5" fill="#c65d5a"/><circle cx="62" cy="46" r="4" fill="#c65d5a"/>
+</g></defs>
+<rect width="160" height="240" fill="#d7c4df"/>
+<use href="#spray"/><use href="#spray" transform="translate(160) scale(-1 1)"/><use href="#spray" transform="translate(0 240) scale(1 -1)"/><use href="#spray" transform="translate(160 240) scale(-1)"/>
+<g fill="#462c4e" font-family="Georgia,serif" text-anchor="middle"><text x="82" y="79" font-size="10.5" letter-spacing="1.8">JANE AUSTEN</text>
+<text x="82" y="113" font-size="29">Pride</text><text x="82" y="131" font-size="15" font-style="italic">and</text><text x="82" y="155" font-size="24">Prejudice</text></g>
+</svg>

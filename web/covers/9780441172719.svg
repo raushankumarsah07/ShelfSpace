@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 240">
+<defs><linearGradient id="air" x2="0" y2="1"><stop stop-color="#c84328"/><stop offset="1" stop-color="#ffb457"/></linearGradient></defs>
+<rect width="160" height="240" fill="url(#air)"/>
+<circle cx="95" cy="114" r="47" fill="#ffdf8a"/>
+<path d="M0 95Q46 110 94 132T160 145V240H0" fill="#ef8d41"/>
+<path d="M0 169Q111 116 160 117V240H0" fill="#b83d1d"/>
+<path d="M0 164L137 130Q112 133 88 161L0 194Z" fill="#f4ae53"/>
+<path d="M0 146Q101 152 160 191V240H0" fill="#72251e"/>
+<path d="M0 209Q97 171 160 169V240H0" fill="#321f23"/>
+<path d="M91 158L94 144L98 159L103 163ZM94 145L81 148L93 142" fill="#37231f"/>
+<g fill="#fff2c1" font-family="Arial,sans-serif" text-anchor="middle"><text x="83" y="48" font-size="37" letter-spacing="5">DUNE</text><text x="83" y="220" font-size="12" letter-spacing="1">FRANK HERBERT</text></g>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 240">
+<rect width="160" height="240" fill="#b4d7e4"/>
+<g fill="none" stroke="#00569b" stroke-width="3"><circle cx="82" cy="172" r="56"/><circle cx="82" cy="172" r="46"/><circle cx="82" cy="172" r="36"/><circle cx="82" cy="172" r="26"/><circle cx="82" cy="172" r="16"/><circle cx="82" cy="172" r="6"/></g>
+<path d="M0 165H160V240H0Z" fill="#094b7d"/>
+<g font-family="Arial" font-weight="bold" text-anchor="middle" fill="#0d3a66">
+<text x="82" y="56" font-size="44">DEEP</text><text x="82" y="96" font-size="43">WORK</text>
+<text x="82" y="210" fill="#ffffff" font-size="14" letter-spacing="1.5">CAL NEWPORT</text></g>
+</svg>

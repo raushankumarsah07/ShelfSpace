@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 240">
+<defs><pattern id="vine" width="40" height="48" patternUnits="userSpaceOnUse">
+<path d="M19 46Q19 29 3 25Q1 44 19 46M21 39Q21 20 37 19Q35 35 21 39" fill="#72805c"/>
+<path fill="#ef9a94" d="M20 23Q3 22 8 6Q16 7 20 16Q25 7 31 5Q37 23 20 23"/></pattern></defs>
+<rect width="160" height="240" fill="#6f2945"/><rect width="160" height="240" fill="url(#vine)"/>
+<path d="M10 46H151V194H10Z" fill="#fff1d6" stroke="#e8988b" stroke-width="4"/>
+<g text-anchor="middle" fill="#6f2945" font-family="Georgia"><text x="81" y="99" font-size="31">Little</text><text x="81" y="131" font-size="31">Women</text><text x="81" y="162" font-size="11">Louisa May Alcott</text></g>
+</svg>

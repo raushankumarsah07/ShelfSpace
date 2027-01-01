@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 240">
+<defs><path id="pine" d="M0 0L-5 18H-2L-9 32H-5L-14 48H14L5 32H9L2 18H5Z"/></defs>
+<rect width="160" height="240" fill="#10483f"/>
+<circle cx="82" cy="124" r="57" fill="#dbac56"/>
+<circle cx="82" cy="124" r="61" stroke="#e6d290" fill="none"/>
+<circle cx="94" cy="97" r="20" fill="#ffeaad"/>
+<path d="M0 141L30 104L48 119L73 77L111 129L129 103L160 142V196H0" fill="#79a288"/>
+<path d="M0 149L30 104L20 133L41 123L73 77L58 130L70 122L60 147L92 123L111 145L129 103L126 140L160 161V196H0" fill="#194638"/>
+<path d="M44 121L73 77L104 119L82 103L85 112L73 101L62 117L65 104Z" fill="#f4dfaa"/>
+<path d="M0 183Q85 133 160 173V240H0" fill="#377758"/>
+<path d="M37 204Q49 184 91 177Q126 171 81 164Q70 161 92 158Q81 162 95 163Q144 171 102 180Q69 185 65 204Z" fill="#efcd73"/>
+<g fill="#092f2d"><use href="#pine" x="20" y="129"/><use href="#pine" x="38" y="147"/><use href="#pine" x="138" y="139"/><use href="#pine" x="121" y="160"/><path d="M0 185Q72 198 160 178V240H0Z"/></g>
+<g fill="#f8e0a1" font-family="Georgia,serif" text-anchor="middle">
+<text x="82" y="26" font-size="13" letter-spacing="4">THE</text><text x="82" y="55" font-size="29" letter-spacing="1.4">HOBBIT</text>
+<text x="82" y="222" font-size="14" letter-spacing="1">J.R.R. TOLKIEN</text></g>
+</svg>

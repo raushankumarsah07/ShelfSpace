@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 240">
+<rect width="160" height="240" fill="#ece4cd"/>
+<circle cx="84" cy="127" r="49" fill="#ca482f"/>
+<path d="M0 170L33 132L56 159L87 97L135 157L160 131V240H0" fill="#273e43"/>
+<path d="M87 97L52 167L81 138L74 162L101 115Z" fill="#747e74"/>
+<path d="M0 160L33 180L74 162L103 185L160 147V240H0" fill="#19272c"/>
+<g font-family="Georgia" font-size="19" text-anchor="middle"><text x="83" y="38">THE ART</text><text x="83" y="61">OF WAR</text><text x="83" y="213" font-size="15" fill="#efdec1" letter-spacing="2">SUN TZU</text></g>
+</svg>

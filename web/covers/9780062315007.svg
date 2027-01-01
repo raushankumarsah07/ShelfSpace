@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 240">
+<rect width="160" height="240" fill="#f5c359"/>
+<g fill="#9a3126" text-anchor="middle" font-family="Georgia"><text x="81" y="36" font-size="14">THE</text><text x="81" y="59" font-size="21">ALCHEMIST</text>
+<circle cx="80" cy="132" r="42" fill="none" stroke="#9a3126" stroke-width="2"/>
+<circle cx="80" cy="132" r="50" fill="none" stroke="#9a3126" stroke-dasharray="2 4" stroke-width="12"/>
+<circle cx="80" cy="132" r="27"/><path d="M80 101L108 147H52ZM80 163L52 117H108Z" fill="none" stroke="#ffe6a0" stroke-width="2"/>
+<text x="81" y="217" font-size="15">PAULO COELHO</text></g>
+</svg>

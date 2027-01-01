@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 240">
+<defs>
+<pattern id="dots" width="4" height="4" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.34" fill="#b87622"/></pattern>
+</defs>
+<rect width="160" height="240" fill="#fffbef"/>
+<g font-family="Arial,sans-serif" text-anchor="middle">
+<text x="82" y="21" font-size="6.4" font-weight="bold" letter-spacing="1.3" fill="#715625">TINY CHANGES</text>
+<text x="82" y="31" font-size="6.4" font-weight="bold" letter-spacing="1.3" fill="#715625">REMARKABLE RESULTS</text>
+<g fill="#a46518" font-weight="bold" font-size="40" letter-spacing="-2">
+<text x="82" y="81">Atomic</text><text x="82" y="118">Habits</text>
+</g>
+<g fill="none" stroke-width="7" stroke="url(#dots)">
+<circle cx="70" cy="160" r="25"/><circle cx="94" cy="160" r="25"/><ellipse cx="82" cy="160" rx="50" ry="15" transform="rotate(-28 82 160)"/>
+</g>
+<text fill="#2b2722" x="82" y="221" font-weight="bold" font-size="19" letter-spacing="-.7">James Clear</text>
+</g></svg>

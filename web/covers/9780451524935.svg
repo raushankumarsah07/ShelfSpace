@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 240">
+<rect width="160" height="240" fill="#da503f"/>
+<path d="M0 57L160 79V172L0 156Z" fill="#1d2623"/>
+<path d="M10 111Q80 36 152 120Q80 194 10 111" fill="#ffe9c7"/>
+<circle cx="81" cy="116" r="33" fill="#d94331"/>
+<circle cx="81" cy="116" r="21" fill="#181e1c"/>
+<circle cx="91" cy="103" r="7" fill="#fff4df"/>
+<g text-anchor="middle" font-family="Arial" font-weight="bold" fill="#1c201e"><text x="81" y="44" font-size="15">GEORGE ORWELL</text>
+<text x="81" y="220" font-size="59" letter-spacing="-3">1984</text></g>
+</svg>
