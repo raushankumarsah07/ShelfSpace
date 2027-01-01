@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>ShelfSpace · Library desk</title>
+    <link rel="icon" href="assets/logo.svg" />
+    <link rel="stylesheet" href="style.css" />
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <header>
+      <div class="wrap top">
+        <a href="#catalog" class="brand"
+          ><img src="assets/logo.svg" alt="" width="38" height="38" />ShelfSpace</a
+        >
+        <nav aria-label="Library">
+          <a href="#catalog"><i data-icon="library"></i>Catalog</a>
+          <a href="#loans"><i data-icon="arrow-left-right"></i>Loans <span id="loan-count"></span></a>
+          <a href="#guide"><i data-icon="code-xml"></i>Project guide</a>
+        </nav>
+        <div class="actions">
+          <button class="primary" data-action="add"><i data-icon="plus"></i>Add book</button>
+          <span class="avatar" aria-label="Raushan Kumar">RK</span>
+        </div>
+      </div>
+    </header>
+
+    <main class="wrap">
+      <div id="connection" role="alert" hidden>
+        Can't reach the library. Start the local Python server and try again.
+        <button data-action="reload">Retry</button>
+      </div>
+      <section id="overview" class="hero" aria-label="Library overview">
+        <div class="eyebrow"><i data-icon="sun"></i><span id="today">Library desk</span></div>
+        <h1>Welcome back, Raushan<span>.</span></h1>
+        <div id="stats"></div>
+      </section>
+      <section id="collection" hidden>
+        <div class="toolbar">
+          <div class="section-title">
+            <h2 id="page-title">Book catalog</h2>
+            <span id="count" aria-live="polite"></span>
+          </div>
+          <div class="tools">
+            <label class="search">
+              <i data-icon="search"></i>
+              <input
+                type="search"
+                id="search"
+                aria-label="Search catalog"
+                placeholder="Title, author or ISBN"
+                maxlength="140"
+              />
+            </label>
+            <label class="filter">
+              <i data-icon="sliders-horizontal"></i>
+              <select id="filter" aria-label="Filter catalog"></select>
+              <i data-icon="chevron-down"></i>
+            </label>
+            <div id="switch" aria-label="Catalog layout" role="group">
+              <button data-action="grid" aria-label="Grid view" aria-pressed="true">
+                <i data-icon="layout-grid"></i>
+              </button>
+              <button data-action="list" aria-label="List view" aria-pressed="false">
+                <i data-icon="list"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+        <div id="results"></div>
+      </section>
+      <section id="guide" hidden>
+        <div class="guide-head">
+          <div class="eyebrow"><i data-icon="code-xml"></i> SkillMe · Week 1</div>
+          <h1>Inside ShelfSpace</h1>
+          <p>
+            Follow a book from the shelf to a borrower and back. Expand a step to see the Python behind
+            it.
+          </p>
+        </div>
+        <div class="guide-columns">
+          <article>
+            <h2>One loan, step by step</h2>
+            <p>
+              These examples share a fresh library. Run <code>python3 demo.py</code> in your project
+              folder to see the same flow.
+            </p>
+            <details open>
+              <summary>1. Register an edition and a copy</summary>
+              <p>
+                A <code>Book</code> describes an edition by its ISBN. Each physical
+                <code>Copy</code> has its own ID and availability. <code>add_book()</code> creates one
+                copy by default.
+              </p>
+              <pre>
+from demo import make_library
+
+desk = make_library(seed=False)
+book = desk.add_book(
+    "Atomic Habits", "James Clear",
+    "9780735211292"
+)</pre>
+            </details>
+            <details>
+              <summary>2. Check out a copy</summary>
+              <p>
+                <code>checkout()</code> takes the first available copy, records a <code>Loan</code>, and
+                sets the due date 14 days ahead. Borrowing the last copy again raises
+                <code>NoCopyAvailableError</code>.
+              </p>
+              <pre>
+loan = desk.checkout(book.isbn, "Raushan")
+print(loan.due_date)
+assert not loan.copy.is_available</pre>
+            </details>
+            <details>
+              <summary>3. Find overdue loans</summary>
+              <p>
+                <code>list_overdue()</code> selects open loans past their due date. A loan due today is
+                still on time.
+              </p>
+              <pre>
+from datetime import timedelta
+
+later = loan.due_date + timedelta(days=1)
+assert loan in desk.list_overdue(later)</pre>
+            </details>
+            <details>
+              <summary>4. Return the copy</summary>
+              <p>
+                <code>return_copy()</code> uses the loan ID to free that exact copy. A second return
+                raises <code>AlreadyReturnedError</code>. An unknown ID raises
+                <code>LoanNotFoundError</code>.
+              </p>
+              <pre>
+desk.return_copy(loan.loan_id)
+assert loan.returned
+assert loan.copy.is_available</pre>
+            </details>
+          </article>
+          <aside>
+            <h2>Tools &amp; files</h2>
+            <div class="tool">
+              <i data-icon="braces"></i>
+              <div>
+                <strong>Python dataclasses</strong>
+                <p><code>models.py</code> defines Book, Copy and Loan.</p>
+              </div>
+            </div>
+            <div class="tool">
+              <i data-icon="database"></i>
+              <div>
+                <strong>In-memory dictionaries</strong>
+                <p>
+                  <code>store.py</code> uses add, get and list to store records by ID. Restarting the
+                  server clears changes.
+                </p>
+              </div>
+            </div>
+            <div class="tool">
+              <i data-icon="layers"></i>
+              <div>
+                <strong>Service layer</strong>
+                <p>
+                  <code>library_service.py</code> checks the lending rules and uses the repositories.
+                </p>
+              </div>
+            </div>
+            <div class="tool">
+              <i data-icon="file-code"></i>
+              <div>
+                <strong>Browser &amp; HTTP</strong>
+                <p>
+                  HTML and CSS display the library. JavaScript sends JSON to Python's
+                  <code>http.server</code> in <code>main.py</code>.
+                </p>
+              </div>
+            </div>
+            <div class="tool">
+              <i data-icon="terminal"></i>
+              <div>
+                <strong>pytest</strong>
+                <p>Run <code>pytest -v</code> to verify the lending rules and browser requests.</p>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </section>
+    </main>
+    <footer class="wrap">
+      <span><i data-icon="database"></i>In memory · Changes reset when the server restarts</span>
+      <a href="https://github.com/raushankumarsah07/ShelfSpace" target="_blank" rel="noopener"
+        >View on GitHub <i data-icon="arrow-up-right"></i
+      ></a>
+    </footer>
+    <dialog aria-labelledby="dialog-title">
+      <div class="dialog-head">
+        <h2 id="dialog-title"></h2>
+        <button data-action="close" aria-label="Close"><i data-icon="x"></i></button>
+      </div>
+      <form id="editor"></form>
+    </dialog>
+    <div id="toast" role="status" hidden></div>
+  </body>
+</html>
